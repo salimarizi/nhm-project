@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"/Users/salim/Documents/Opportunity and Vacancy/assetmanagement\"/*.php \"/Users/salim/Documents/Opportunity and Vacancy/assetmanagement\"/public/*.php \"/Users/salim/Documents/Opportunity and Vacancy/assetmanagement\"/handlers/*.php)"
+    ]
+  }
+}
